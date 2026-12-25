@@ -5,6 +5,7 @@
 Applied Mathematics student focused on building asynchronous Telegram bots, FastAPI & SQLite-backed services, AI integrations, and Windows desktop automation tools. I care about clean modular architecture, idempotent background jobs, automated testing, and reliable deployments.
 
 [![CV](https://img.shields.io/badge/CV-View%20Resume-111827?style=flat-square&logo=readthedocs&logoColor=white)](https://canva.link/6z72vck9eafqsfo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vitalii%20Yakivchuk-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitalii-yakivchuk/)
 [![Telegram](https://img.shields.io/badge/Telegram-@Kasen69-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Kasen69)
 [![Email](https://img.shields.io/badge/Email-vitalyakiv@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vitalyakiv@gmail.com)
 
